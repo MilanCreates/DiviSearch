@@ -1,0 +1,1001 @@
+Datum	Unternehmen	Relevant	Event	Info
+10.03.25	Banco Bradesco SA BRADPfd Shs		Hauptversammlung	-
+12.03.25	Analog Devices Inc.		Hauptversammlung	-
+12.03.25	Johnson Controls International PLC		Hauptversammlung	-
+12.03.25	TE Connectivity Ltd.		Hauptversammlung	-
+13.03.25	Agilent Technologies Inc.		Hauptversammlung	-
+13.03.25	F5 Networks Inc.		Hauptversammlung	-
+13.03.25	Wärtsilä Oyj (Abp B) (Wartsila)		Hauptversammlung	-
+14.03.25	Mapfre		Hauptversammlung	-
+15.03.25	HUGO BOSS AG		Hauptversammlung	-
+15.03.25	Swiss Prime Site AG		Hauptversammlung	-
+18.03.25	All for One Group AG		Hauptversammlung	-
+18.03.25	Bellevue AG		Hauptversammlung	-
+18.03.25	BRAIN Biotech AG		Hauptversammlung	-
+18.03.25	Dätwyler AG		Hauptversammlung	-
+19.03.25	ALSO AG		Hauptversammlung	-
+19.03.25	BB Biotech AG		Hauptversammlung	-
+19.03.25	Samsung GDRS		Hauptversammlung	-
+19.03.25	Samsung SDI Co. Ltd.		Hauptversammlung	-
+20.03.25	Givaudan AG		Hauptversammlung	-
+20.03.25	Gjensidige Forsikring ASA		Hauptversammlung	-
+20.03.25	Kemira Oyj		Hauptversammlung	-
+20.03.25	Keysight Technologies Inc		Hauptversammlung	-
+20.03.25	Nordea Bank Abp Registered Shs		Hauptversammlung	-
+20.03.25	Stora Enso Oyj (R)		Hauptversammlung	-
+20.03.25	Walt Disney		Hauptversammlung	-
+21.03.25	EFG International AG		Hauptversammlung	-
+21.03.25	Kao Corp.		Hauptversammlung	-
+21.03.25	Kubota Corp.		Hauptversammlung	-
+24.03.25	BELIMO Holding AG		Hauptversammlung	-
+24.03.25	Kesko Oyj (B)		Hauptversammlung	-
+25.03.25	Bridgestone Corp.		Hauptversammlung	-
+25.03.25	Ericsson (Telefon AB L.M.Ericsson) (B)		Hauptversammlung	-
+25.03.25	Fresenius SE & Co. KGaA (St.)		Hauptversammlung	-
+25.03.25	MeVis Medical Solutions AG		Hauptversammlung	-
+25.03.25	Neste		Hauptversammlung	-
+25.03.25	Roche AG (Genussschein)		Hauptversammlung	-
+25.03.25	Roche Holding AG (Inhaberaktie)		Hauptversammlung	-
+25.03.25	Sika AG		Hauptversammlung	-
+26.03.25	Asahi Group Holdings Ltd.		Hauptversammlung	-
+26.03.25	Japan Tobacco Inc.		Hauptversammlung	-
+26.03.25	Portugal Telecom S.A.		Hauptversammlung	-
+26.03.25	Raiffeisen		Hauptversammlung	-
+26.03.25	SGS SA		Hauptversammlung	-
+26.03.25	Shiseido Co. Ltd.		Hauptversammlung	-
+26.03.25	Svenska Handelsbanken AB (A)		Hauptversammlung	-
+26.03.25	Swedbank AB		Hauptversammlung	-
+27.03.25	ABB (Asea Brown Boveri)		Hauptversammlung	-
+27.03.25	Andritz AG		Hauptversammlung	-
+27.03.25	Chugai Pharmaceutical Co. Ltd.		Hauptversammlung	-
+27.03.25	Credicorp LtdShs		Hauptversammlung	-
+27.03.25	DKSH AG		Hauptversammlung	-
+27.03.25	Essity AB Registered Shs -B-		Hauptversammlung	-
+27.03.25	Evolva Holding AG		Hauptversammlung	-
+27.03.25	Konecranes		Hauptversammlung	-
+27.03.25	Leonteq AG		Hauptversammlung	-
+27.03.25	Novo Nordisk		Hauptversammlung	-
+27.03.25	Sartorius AG St.		Hauptversammlung	-
+27.03.25	Sartorius AG Vz.		Hauptversammlung	-
+27.03.25	UPM-Kymmene Oyj (UPM-Kymmene Corp.)		Hauptversammlung	-
+28.03.25	Canon Inc.		Hauptversammlung	-
+28.03.25	Epic Suisse		Hauptversammlung	-
+28.03.25	Kirin Holdings Co. Ltd.		Hauptversammlung	-
+28.03.25	Otsuka Holdings Co Ltd		Hauptversammlung	-
+28.03.25	Rakuten Inc.		Hauptversammlung	-
+31.03.25	Cham Swiss Properties AG		Hauptversammlung	-
+31.03.25	KT Corp. (Spons. ADRS)		Hauptversammlung	-
+31.03.25	Mobimo AG		Hauptversammlung	-
+01.04.25	Clariant AG (N)		Hauptversammlung	-
+01.04.25	Deutsche Konsum REIT-AG		Hauptversammlung	-
+01.04.25	Fortum Oyj		Hauptversammlung	-
+01.04.25	Skandinaviska Enskilda Banken AB (SEB)		Hauptversammlung	-
+01.04.25	SKF Group (B, Fria)		Hauptversammlung	-
+02.04.25	Autoneum AG		Hauptversammlung	-
+02.04.25	Elisa Oyj		Hauptversammlung	-
+02.04.25	Hewlett Packard Enterprise Co.		Hauptversammlung	-
+02.04.25	Huber + Suhner AG		Hauptversammlung	-
+02.04.25	mobilezone ag		Hauptversammlung	-
+02.04.25	PLAZZA AG		Hauptversammlung	-
+02.04.25	Schlumberger N.V. (Ltd.)		Hauptversammlung	-
+02.04.25	Volvo AB (B)		Hauptversammlung	-
+02.04.25	Vontobel AG (N)		Hauptversammlung	-
+03.04.25	Aurubis		Hauptversammlung	-
+03.04.25	Canadian Imperial Bank of Commerce (CIBC)		Hauptversammlung	-
+03.04.25	Orion Corporation (New) (B)		Hauptversammlung	-
+03.04.25	PSP Swiss Property AG		Hauptversammlung	-
+03.04.25	Rio Tinto plc		Hauptversammlung	-
+03.04.25	SES Global S.A. (Bearer FDRS)		Hauptversammlung	-
+03.04.25	YIT OyjShs		Hauptversammlung	-
+03.04.25	Zehnder AG (A)		Hauptversammlung	-
+04.04.25	BAWAG		Hauptversammlung	-
+04.04.25	Svenska Cellulosa AB (SCA)		Hauptversammlung	-
+07.04.25	Skanska		Hauptversammlung	-
+08.04.25	A.O. Smith Corp.		Hauptversammlung	-
+08.04.25	Bell AG		Hauptversammlung	-
+08.04.25	Calida AG		Hauptversammlung	-
+08.04.25	Scotiabank (Bank of Nova Scotia)		Hauptversammlung	-
+08.04.25	SIG Combibloc		Hauptversammlung	-
+08.04.25	V-Zug		Hauptversammlung	-
+09.04.25	Ahold Delhaize (Ahold)		Hauptversammlung	-
+09.04.25	Carrier Global Corporation Registered Shs When Issued		Hauptversammlung	-
+09.04.25	Deutsche Telekom AG		Hauptversammlung	-
+09.04.25	Lennar Corp.		Hauptversammlung	-
+09.04.25	Österreichische Post AG		Hauptversammlung	-
+09.04.25	PolyPeptide		Hauptversammlung	-
+09.04.25	SBM Offshore		Hauptversammlung	-
+09.04.25	Schweiter Technologies AG		Hauptversammlung	-
+09.04.25	Storebrand AsaShs		Hauptversammlung	-
+09.04.25	Telia		Hauptversammlung	-
+09.04.25	Zurich Insurance AG (Zürich)		Hauptversammlung	-
+10.04.25	Aalberts		Hauptversammlung	-
+10.04.25	Comet Holding AG		Hauptversammlung	-
+10.04.25	Dow Inc		Hauptversammlung	-
+10.04.25	EDP-Energias de Portugal SAShs American Deposit Receipts Repr 10 Shs		Hauptversammlung	-
+10.04.25	Galenica AG		Hauptversammlung	-
+10.04.25	Gerdau S.A. (Vz.)		Hauptversammlung	-
+10.04.25	Julius Bär		Hauptversammlung	-
+10.04.25	PannErgy NyRt.		Hauptversammlung	-
+10.04.25	Royal Bank of Canada		Hauptversammlung	-
+10.04.25	Synopsys Inc.		Hauptversammlung	-
+10.04.25	Tecan (N)		Hauptversammlung	-
+10.04.25	Telefonica S.A.		Hauptversammlung	-
+10.04.25	Toronto-Dominion Bank		Hauptversammlung	-
+10.04.25	UBS		Hauptversammlung	-
+11.04.25	AstraZeneca PLC		Hauptversammlung	-
+11.04.25	AstraZeneca PLC (spons. ADRs)		Hauptversammlung	-
+11.04.25	Bank of Montreal		Hauptversammlung	-
+11.04.25	Bossard AG		Hauptversammlung	-
+11.04.25	Swiss Re AG		Hauptversammlung	-
+11.04.25	TX Group		Hauptversammlung	-
+14.04.25	Flughafen Zürich AG		Hauptversammlung	-
+14.04.25	HP Inc (ex Hewlett-Packard)		Hauptversammlung	-
+15.04.25	Airbus SE		Hauptversammlung	-
+15.04.25	Bank of New York Mellon		Hauptversammlung	-
+15.04.25	Fifth Third Bancorp		Hauptversammlung	-
+15.04.25	Gurit Holding AG		Hauptversammlung	-
+15.04.25	Kuros (Kuros Biosciences)		Hauptversammlung	-
+15.04.25	M&T Bank Corp.		Hauptversammlung	-
+15.04.25	Magyar Telekom Telecommunications PLC		Hauptversammlung	-
+15.04.25	Moody's Corp.		Hauptversammlung	-
+15.04.25	Sandoz		Hauptversammlung	-
+15.04.25	Stellantis		Hauptversammlung	-
+15.04.25	U.S. Bancorp		Hauptversammlung	-
+16.04.25	Ascom		Hauptversammlung	-
+16.04.25	Basilea Pharmaceutica AG		Hauptversammlung	-
+16.04.25	BAT PLC (British American Tobacco)		Hauptversammlung	-
+16.04.25	Bucher Industries AG		Hauptversammlung	-
+16.04.25	Carnival Corp & plc paired		Hauptversammlung	-
+16.04.25	CenterPoint Energy Inc.		Hauptversammlung	-
+16.04.25	Ferrari N.V.		Hauptversammlung	-
+16.04.25	Georg Fischer AG		Hauptversammlung	-
+16.04.25	Huntington Bancshares Inc.		Hauptversammlung	-
+16.04.25	Komax AG		Hauptversammlung	-
+16.04.25	KPN		Hauptversammlung	-
+16.04.25	Lindt AG (N) (Lindt & Sprüngli)		Hauptversammlung	-
+16.04.25	Lindt AG (PS) (Lindt & Sprüngli)		Hauptversammlung	-
+16.04.25	Mikron AG (Mikron Technology)		Hauptversammlung	-
+16.04.25	Molecular Partners AG		Hauptversammlung	-
+16.04.25	Nestlé SA (Nestle)		Hauptversammlung	-
+16.04.25	Petrobras SA (Petroleo Brasileiro)		Hauptversammlung	-
+16.04.25	Petrobras SA (Petroleo Brasileiro)		Hauptversammlung	-
+16.04.25	Petrobras SA (Petroleo Brasileiro) (spons. ADRs)		Hauptversammlung	-
+16.04.25	Petroleo Brasileiro SA - Petrobras (spons. ADRs)		Hauptversammlung	-
+16.04.25	Proximus (ex Belgacom)		Hauptversammlung	-
+16.04.25	Regions Financial Corp.		Hauptversammlung	-
+16.04.25	Sherwin-Williams Co.		Hauptversammlung	-
+16.04.25	u-blox AG		Hauptversammlung	-
+17.04.25	Adecco SA		Hauptversammlung	-
+17.04.25	BP plc (British Petrol)		Hauptversammlung	-
+17.04.25	Cicor Technologies Ltd.		Hauptversammlung	-
+17.04.25	Covestro AG		Hauptversammlung	-
+17.04.25	Heineken Holding N.V.		Hauptversammlung	-
+17.04.25	Heineken N.V.		Hauptversammlung	-
+17.04.25	HIAG Immobilien AG		Hauptversammlung	-
+17.04.25	Humana Inc.		Hauptversammlung	-
+17.04.25	Kudelski S.A. (I)		Hauptversammlung	-
+17.04.25	Lenzing AG		Hauptversammlung	-
+17.04.25	LVMH Moet Hennessy Louis Vuitton S.A.		Hauptversammlung	-
+17.04.25	NOVATEK		Hauptversammlung	-
+17.04.25	Orange Polska S.A.		Hauptversammlung	-
+17.04.25	PPG Industries Inc.		Hauptversammlung	-
+17.04.25	StarragTornos Holding		Hauptversammlung	-
+17.04.25	Stolt-Nielsen Ltd		Hauptversammlung	-
+17.04.25	Texas Instruments Inc. (TI)		Hauptversammlung	-
+18.04.25	Harris Corp Registered Shs		Hauptversammlung	-
+21.04.25	Broadcom		Hauptversammlung	-
+22.04.25	Adobe Inc.		Hauptversammlung	-
+22.04.25	Bank of America Corp.		Hauptversammlung	-
+22.04.25	Beazley PLC		Hauptversammlung	-
+22.04.25	Bystronic (ex Conzzeta)		Hauptversammlung	-
+22.04.25	Charter Inc (A) (Charter Communications)		Hauptversammlung	-
+22.04.25	Erie Indemnity Co.		Hauptversammlung	-
+22.04.25	Getinge AB		Hauptversammlung	-
+22.04.25	ING Group		Hauptversammlung	-
+22.04.25	MSCI		Hauptversammlung	-
+22.04.25	Northern Trust Corp.		Hauptversammlung	-
+22.04.25	PerkinElmer Inc.		Hauptversammlung	-
+22.04.25	Public Service Enterprise Group Inc.		Hauptversammlung	-
+22.04.25	Rollins IncShs		Hauptversammlung	-
+23.04.25	ABN Amro		Hauptversammlung	-
+23.04.25	ASML Holding NV NY Registered Shs		Hauptversammlung	-
+23.04.25	ASML NV		Hauptversammlung	-
+23.04.25	Assa Abloy AB (B)		Hauptversammlung	-
+23.04.25	Bezeq Israel Telecom Ltd. (Reg. Shares)		Hauptversammlung	-
+23.04.25	Bunzl plc		Hauptversammlung	-
+23.04.25	COLTENE AG		Hauptversammlung	-
+23.04.25	Domino's Pizza Inc.		Hauptversammlung	-
+23.04.25	Eaton Corporation Public Limited Company		Hauptversammlung	-
+23.04.25	Entain PLC Registered Shs		Hauptversammlung	-
+23.04.25	Galderma		Hauptversammlung	-
+23.04.25	Goldman Sachs		Hauptversammlung	-
+23.04.25	Medmix		Hauptversammlung	-
+23.04.25	NatWest Group PLC Registered Shs		Hauptversammlung	-
+23.04.25	Newron Pharmaceuticals S.p.A.Az.		Hauptversammlung	-
+23.04.25	PNC Financial Services Group Inc.		Hauptversammlung	-
+23.04.25	Rogers Communications Inc.		Hauptversammlung	-
+23.04.25	Sekisui House Ltd.		Hauptversammlung	-
+23.04.25	Teledyne Technologies Inc.		Hauptversammlung	-
+23.04.25	The Cigna Group Registered Shs		Hauptversammlung	-
+23.04.25	Vopak N.V.		Hauptversammlung	-
+24.04.25	ABG Sundal Collier ASAShs		Hauptversammlung	-
+24.04.25	American Shipping Company ASA		Hauptversammlung	-
+24.04.25	Avery Dennison Corp.		Hauptversammlung	-
+24.04.25	Boeing Co.		Hauptversammlung	-
+24.04.25	Cembra Money Bank AG		Hauptversammlung	-
+24.04.25	Citizens Financial Group Inc		Hauptversammlung	-
+24.04.25	Compagnie Foncière Klépierre S.A. (Klepierre S.A.)		Hauptversammlung	-
+24.04.25	Companhia Paranaense de Energia - COPELPfd Shs -B-		Hauptversammlung	-
+24.04.25	Danone S.A.		Hauptversammlung	-
+24.04.25	Edison International		Hauptversammlung	-
+24.04.25	Elma Electronic AG (N)		Hauptversammlung	-
+24.04.25	Engie (ex GDF Suez)		Hauptversammlung	-
+24.04.25	Eurofins Scientific SE		Hauptversammlung	-
+24.04.25	Fastenal Co.		Hauptversammlung	-
+24.04.25	First Sensor AG		Hauptversammlung	-
+24.04.25	Global Payments Inc.		Hauptversammlung	-
+24.04.25	Globe Life Inc		Hauptversammlung	-
+24.04.25	HCA Holdings Inc.		Hauptversammlung	-
+24.04.25	Healthpeak Properties Inc Registered Shs		Hauptversammlung	-
+24.04.25	Hikma Pharmaceuticals PLCShs		Hauptversammlung	-
+24.04.25	IQVIA Holdings Inc Registered Shs		Hauptversammlung	-
+24.04.25	J.B. Hunt Transportation Services Inc.		Hauptversammlung	-
+24.04.25	Jeronimo Martins SGPS S.A.		Hauptversammlung	-
+24.04.25	Johnson & Johnson		Hauptversammlung	-
+24.04.25	Kardex AG		Hauptversammlung	-
+24.04.25	Kering		Hauptversammlung	-
+24.04.25	Nordic Nanovector ASA		Hauptversammlung	-
+24.04.25	Orkla AS		Hauptversammlung	-
+24.04.25	Outotec OyjShs		Hauptversammlung	-
+24.04.25	Pfizer Inc.		Hauptversammlung	-
+24.04.25	RELX PLC (ex Reed Elsevier)		Hauptversammlung	-
+24.04.25	Rieter AG (N)		Hauptversammlung	-
+24.04.25	Scatec Solar ASA		Hauptversammlung	-
+24.04.25	Schaeffler AG		Hauptversammlung	-
+24.04.25	Schoeller-Bleckmann		Hauptversammlung	-
+24.04.25	Snap-On Inc.		Hauptversammlung	-
+24.04.25	UCB S.A.		Hauptversammlung	-
+24.04.25	Veolia Environnement S.A.		Hauptversammlung	-
+24.04.25	Weir Group PLC		Hauptversammlung	-
+25.04.25	Akzo Nobel N.V.		Hauptversammlung	-
+25.04.25	Allreal AG		Hauptversammlung	-
+25.04.25	Arbonia AG		Hauptversammlung	-
+25.04.25	ASMALLWORLD AG		Hauptversammlung	-
+25.04.25	Baloise AG (N) (Baloise Holding)		Hauptversammlung	-
+25.04.25	Bayer		Hauptversammlung	-
+25.04.25	Helvetia Holding AG		Hauptversammlung	-
+25.04.25	IMCD N.V.		Hauptversammlung	-
+25.04.25	Medartis Holding AG		Hauptversammlung	-
+25.04.25	Orságos Takar. És. Ker. BK O.N.		Hauptversammlung	-
+25.04.25	Stanley Black & Decker Inc		Hauptversammlung	-
+25.04.25	Usinas Siderurgicas de Minas Gerais SA-UsiminasPfd Shs -A-		Hauptversammlung	-
+25.04.25	VP Bank		Hauptversammlung	-
+28.04.25	Aker Solutions ASA		Hauptversammlung	-
+28.04.25	Braskem S.A. (Pfd Shs -A-)		Hauptversammlung	-
+28.04.25	Genuine Parts Co.		Hauptversammlung	-
+28.04.25	Henkel KGaA St.		Hauptversammlung	-
+28.04.25	Henkel KGaA Vz.		Hauptversammlung	-
+28.04.25	Vivendi S.A.		Hauptversammlung	-
+29.04.25	Alfa Laval AB		Hauptversammlung	-
+29.04.25	American Electric Power Co. Inc.		Hauptversammlung	-
+29.04.25	American Express Co.		Hauptversammlung	-
+29.04.25	Atea ASA		Hauptversammlung	-
+29.04.25	BKW AG		Hauptversammlung	-
+29.04.25	Bouygues S.A.		Hauptversammlung	-
+29.04.25	Citigroup Inc.		Hauptversammlung	-
+29.04.25	Comerica Inc.		Hauptversammlung	-
+29.04.25	Constellation Energy Corp Registered Shs When Issued		Hauptversammlung	-
+29.04.25	Endesa S.A.		Hauptversammlung	-
+29.04.25	Entra ASA Unitary 144A-Reg S		Hauptversammlung	-
+29.04.25	Exelon Corp.		Hauptversammlung	-
+29.04.25	Feintool International AG (N) (FIH)		Hauptversammlung	-
+29.04.25	Galapagos		Hauptversammlung	-
+29.04.25	Greek Organisation of Football Prognostics SA OpapShs		Hauptversammlung	-
+29.04.25	Hanesbrands Inc		Hauptversammlung	-
+29.04.25	HOCHTIEF AG		Hauptversammlung	-
+29.04.25	IBM Corp. (International Business Machines)		Hauptversammlung	-
+29.04.25	Kimco Realty Corp.		Hauptversammlung	-
+29.04.25	Lagardere S.C.A.		Hauptversammlung	-
+29.04.25	L'Oréal S.A. (L'Oreal, L Oreal)		Hauptversammlung	-
+29.04.25	Nokia Oyj (Nokia Corp.)		Hauptversammlung	-
+29.04.25	Ocado Group PLC		Hauptversammlung	-
+29.04.25	Paccar Inc.		Hauptversammlung	-
+29.04.25	Rexel S.A.		Hauptversammlung	-
+29.04.25	Sandvik AB		Hauptversammlung	-
+29.04.25	Sanoma-WSOY OyjShs		Hauptversammlung	-
+29.04.25	SCOR SE Prov. Regpt.		Hauptversammlung	-
+29.04.25	SSAB Svenskt Stal AB		Hauptversammlung	-
+29.04.25	Truist Financial Corporation		Hauptversammlung	-
+29.04.25	Unibail-Rodamco		Hauptversammlung	-
+29.04.25	VAT		Hauptversammlung	-
+29.04.25	Verbund AG		Hauptversammlung	-
+29.04.25	Wallenius Wilhelmsen ASA		Hauptversammlung	-
+29.04.25	Wells Fargo & Co.		Hauptversammlung	-
+29.04.25	Williams Companies Inc.		Hauptversammlung	-
+29.04.25	Zwahlen et Mayr SA		Hauptversammlung	-
+30.04.25	AB InBev SA-NV (Anheuser-Busch InBev)		Hauptversammlung	-
+30.04.25	Aker ASAShs -A-		Hauptversammlung	-
+30.04.25	American Water Works Co Inc		Hauptversammlung	-
+30.04.25	Ameriprise Financial Inc		Hauptversammlung	-
+30.04.25	ATOSS Software AG		Hauptversammlung	-
+30.04.25	Aviva PLC Registered Shs		Hauptversammlung	-
+30.04.25	BACHEM HOLDING AG		Hauptversammlung	-
+30.04.25	Bakkafrost		Hauptversammlung	-
+30.04.25	Ball Corp.		Hauptversammlung	-
+30.04.25	Coca-Cola Co.		Hauptversammlung	-
+30.04.25	Companhia Energetica de Minas Gerais - CEMIG Pfd Shs		Hauptversammlung	-
+30.04.25	Corteva Inc Registered Shs When Issued		Hauptversammlung	-
+30.04.25	Coterra Energy		Hauptversammlung	-
+30.04.25	EssilorLuxottica		Hauptversammlung	-
+30.04.25	F&C Investment Trust		Hauptversammlung	-
+30.04.25	GEA		Hauptversammlung	-
+30.04.25	Grainger Inc., W.W.		Hauptversammlung	-
+30.04.25	Hang Lung Properties Ltd.		Hauptversammlung	-
+30.04.25	Hapag-Lloyd AG		Hauptversammlung	-
+30.04.25	Hong Kong Exchanges and Clearing Ltd		Hauptversammlung	-
+30.04.25	Huntington Ingalls Industries Inc.		Hauptversammlung	-
+30.04.25	KBC Groep N.V.		Hauptversammlung	-
+30.04.25	Knorr-Bremse		Hauptversammlung	-
+30.04.25	Lancashire Holdings LtdShs		Hauptversammlung	-
+30.04.25	M&G PLC Registered Shs		Hauptversammlung	-
+30.04.25	Marathon Petroleum Corporation		Hauptversammlung	-
+30.04.25	Mayr-Melnhof Karton AG		Hauptversammlung	-
+30.04.25	Melrose Industries PLC Registered Shs		Hauptversammlung	-
+30.04.25	Moderna Inc		Hauptversammlung	-
+30.04.25	Molina Healthcare		Hauptversammlung	-
+30.04.25	Münchener Rückversicherungs-Gesellschaft AG (Munich Re)		Hauptversammlung	-
+30.04.25	Newmont Corporation		Hauptversammlung	-
+30.04.25	Pool Corp.		Hauptversammlung	-
+30.04.25	PulteGroup Inc		Hauptversammlung	-
+30.04.25	Renault S.A.		Hauptversammlung	-
+30.04.25	RTL		Hauptversammlung	-
+30.04.25	Sanofi S.A.		Hauptversammlung	-
+30.04.25	Segro PLC (REIT)		Hauptversammlung	-
+30.04.25	SFS AG		Hauptversammlung	-
+30.04.25	Smith & Nephew plc		Hauptversammlung	-
+30.04.25	Taylor Wimpey plc		Hauptversammlung	-
+30.04.25	Unilever plc		Hauptversammlung	-
+30.04.25	Vale SA		Hauptversammlung	-
+30.04.25	Varia US Properties		Hauptversammlung	-
+30.04.25	Wilh. Wilhelmsen Holding ASA (A)		Hauptversammlung	-
+30.04.25	Wilh. Wilhelmsen Holding ASA (B)		Hauptversammlung	-
+30.04.25	Wynn Resorts Ltd.		Hauptversammlung	-
+01.05.25	Boston Scientific Corp.		Hauptversammlung	-
+01.05.25	Church & Dwight Co. Inc.		Hauptversammlung	-
+01.05.25	Corning Inc.		Hauptversammlung	-
+01.05.25	Duke Energy Corp		Hauptversammlung	-
+01.05.25	Eastman Chemical Company		Hauptversammlung	-
+01.05.25	Eversource Energy		Hauptversammlung	-
+01.05.25	Howden Joinery Group PLC		Hauptversammlung	-
+01.05.25	International Flavors & Fragrances Inc.		Hauptversammlung	-
+01.05.25	Intuitive Surgical Inc		Hauptversammlung	-
+01.05.25	Kerry Group plc		Hauptversammlung	-
+01.05.25	Kimberly-Clark Corp.		Hauptversammlung	-
+01.05.25	London Stock Exchange (LSE)		Hauptversammlung	-
+01.05.25	Mettler-Toledo International Inc.		Hauptversammlung	-
+01.05.25	NRG Energy Inc.		Hauptversammlung	-
+01.05.25	Perrigo Company PLC		Hauptversammlung	-
+01.05.25	Raytheon Technologies Corp		Hauptversammlung	-
+01.05.25	Rolls-Royce Plc		Hauptversammlung	-
+01.05.25	Schroders PLC Registered Shs		Hauptversammlung	-
+02.05.25	BASF		Hauptversammlung	-
+02.05.25	Canadian National Railway Co.		Hauptversammlung	-
+02.05.25	CMS Energy Corp.		Hauptversammlung	-
+02.05.25	Dairy Farm International Holdings Ltd.		Hauptversammlung	-
+02.05.25	DHL Group (ex Deutsche Post)		Hauptversammlung	-
+02.05.25	Dover Corp.		Hauptversammlung	-
+02.05.25	Edisun Power Europe AG		Hauptversammlung	-
+02.05.25	Entergy Corp.		Hauptversammlung	-
+02.05.25	Hongkong Land Holdings LtdShs		Hauptversammlung	-
+02.05.25	HSBC Holdings plc		Hauptversammlung	-
+02.05.25	Illinois Tool Works Inc.		Hauptversammlung	-
+02.05.25	Jardine Matheson Holdings LtdShs		Hauptversammlung	-
+02.05.25	Leidos Holdings Inc		Hauptversammlung	-
+02.05.25	Mandarin Oriental International Ltd.		Hauptversammlung	-
+02.05.25	Occidental Petroleum Corp.		Hauptversammlung	-
+02.05.25	Pearson plc		Hauptversammlung	-
+03.05.25	Berkshire Hathaway Inc. B		Hauptversammlung	-
+03.05.25	Cincinnati Financial Corp.		Hauptversammlung	-
+05.05.25	Aflac Inc		Hauptversammlung	-
+05.05.25	CA Immobilien		Hauptversammlung	-
+05.05.25	Nordic Semiconductor ASA		Hauptversammlung	-
+05.05.25	Paycom Software Inc		Hauptversammlung	-
+05.05.25	Photocure ASAshs		Hauptversammlung	-
+06.05.25	Accelleron Industries AG		Hauptversammlung	-
+06.05.25	Air Liquide S.A.		Hauptversammlung	-
+06.05.25	Albemarle Corp.		Hauptversammlung	-
+06.05.25	Alcon AG		Hauptversammlung	-
+06.05.25	Aperam S.A.		Hauptversammlung	-
+06.05.25	ArcelorMittal		Hauptversammlung	-
+06.05.25	Baxter International Inc.		Hauptversammlung	-
+06.05.25	CBOE Holdings Inc		Hauptversammlung	-
+06.05.25	CF Industries Holdings Inc		Hauptversammlung	-
+06.05.25	Danaher Corp.		Hauptversammlung	-
+06.05.25	Evergy Inc Registered Shs		Hauptversammlung	-
+06.05.25	Expeditors International of Washington Inc.		Hauptversammlung	-
+06.05.25	GE Aerospace (ex General Electric)		Hauptversammlung	-
+06.05.25	Intel Corp.		Hauptversammlung	-
+06.05.25	Investis Holding AG		Hauptversammlung	-
+06.05.25	Lufthansa AG		Hauptversammlung	-
+06.05.25	Nordex AG		Hauptversammlung	-
+06.05.25	NVR Inc.		Hauptversammlung	-
+06.05.25	Omnicom Group Inc.		Hauptversammlung	-
+06.05.25	Pentair PLC		Hauptversammlung	-
+06.05.25	Schlatter Industries AG		Hauptversammlung	-
+06.05.25	Suncor Energy Inc.		Hauptversammlung	-
+06.05.25	Tenaris S.A. (Spons. ADRs)		Hauptversammlung	-
+06.05.25	The Hershey Co		Hauptversammlung	-
+06.05.25	Tyler Technologies Inc.		Hauptversammlung	-
+06.05.25	Valero Energy Corp.		Hauptversammlung	-
+06.05.25	West Pharmaceutical Services Inc.		Hauptversammlung	-
+07.05.25	Ametek Inc.		Hauptversammlung	-
+07.05.25	BAE Systems plc		Hauptversammlung	-
+07.05.25	Barclays plc		Hauptversammlung	-
+07.05.25	CSX Corp.		Hauptversammlung	-
+07.05.25	Dominion Energy Inc.		Hauptversammlung	-
+07.05.25	EDENRED SA		Hauptversammlung	-
+07.05.25	FUCHS SE VZ		Hauptversammlung	-
+07.05.25	General Dynamics Corp.		Hauptversammlung	-
+07.05.25	Gilead Sciences Inc.		Hauptversammlung	-
+07.05.25	grenke AG		Hauptversammlung	-
+07.05.25	GSK PLC Registered Shs		Hauptversammlung	-
+07.05.25	Hannover Rück		Hauptversammlung	-
+07.05.25	Hennes & Mauritz AB (H & M, H&M)		Hauptversammlung	-
+07.05.25	IDEXX Laboratories		Hauptversammlung	-
+07.05.25	Kühne + Nagel International AG (KN)		Hauptversammlung	-
+07.05.25	Medacta		Hauptversammlung	-
+07.05.25	Mercedes-Benz Group (ex Daimler)		Hauptversammlung	-
+07.05.25	MGM Resorts International		Hauptversammlung	-
+07.05.25	Nokian Renkaat Oyj (Nokian Tyres plc)		Hauptversammlung	-
+07.05.25	Nutrien (Ex Potash Agrium)		Hauptversammlung	-
+07.05.25	PepsiCo Inc.		Hauptversammlung	-
+07.05.25	Philip Morris Inc.		Hauptversammlung	-
+07.05.25	Public Storage		Hauptversammlung	-
+07.05.25	Regency Centers Corp.		Hauptversammlung	-
+07.05.25	Rentokil Initial PlcShs		Hauptversammlung	-
+07.05.25	S&P Global Inc		Hauptversammlung	-
+07.05.25	Schibsted ASA		Hauptversammlung	-
+07.05.25	Schibsted ASA (B)		Hauptversammlung	-
+07.05.25	Schneider Electric S.A.		Hauptversammlung	-
+07.05.25	SKAN		Hauptversammlung	-
+07.05.25	Stadler Rail		Hauptversammlung	-
+07.05.25	Veidekke ASA		Hauptversammlung	-
+07.05.25	Vossloh AG		Hauptversammlung	-
+07.05.25	WACKER CHEMIE AG		Hauptversammlung	-
+08.05.25	Alaska Air Group Inc.		Hauptversammlung	-
+08.05.25	Alcoa Corp		Hauptversammlung	-
+08.05.25	Allianz		Hauptversammlung	-
+08.05.25	Alzchem Group AG		Hauptversammlung	-
+08.05.25	Ameren Corp.		Hauptversammlung	-
+08.05.25	Antofagasta plc		Hauptversammlung	-
+08.05.25	Archer Daniels Midland Co. (ADM)		Hauptversammlung	-
+08.05.25	Azelis Group N.V.		Hauptversammlung	-
+08.05.25	C.H. Robinson Worldwide Inc.		Hauptversammlung	-
+08.05.25	Cadence Design Systems Inc.		Hauptversammlung	-
+08.05.25	Canadian Natural Resources Ltd.		Hauptversammlung	-
+08.05.25	Capital One Financial Corp.		Hauptversammlung	-
+08.05.25	Centrica plc		Hauptversammlung	-
+08.05.25	CME Group Inc (A)		Hauptversammlung	-
+08.05.25	CRH plc		Hauptversammlung	-
+08.05.25	DATA MODUL AG		Hauptversammlung	-
+08.05.25	DTE Energy Co.		Hauptversammlung	-
+08.05.25	Ecolab Inc.		Hauptversammlung	-
+08.05.25	Edwards Lifesciences Corp.		Hauptversammlung	-
+08.05.25	EnBW		Hauptversammlung	-
+08.05.25	Equifax Inc.		Hauptversammlung	-
+08.05.25	Ford Motor Co.		Hauptversammlung	-
+08.05.25	Galaxy Entertainment Group LtdShs		Hauptversammlung	-
+08.05.25	Golden Ocean Group Ltd		Hauptversammlung	-
+08.05.25	IDEX Corp.		Hauptversammlung	-
+08.05.25	IMI PLC		Hauptversammlung	-
+08.05.25	InterContinental Hotels Group plc		Hauptversammlung	-
+08.05.25	JOST Werke AG		Hauptversammlung	-
+08.05.25	KSB SE & Co. KGaA		Hauptversammlung	-
+08.05.25	KSB SE & Co. KGaA Vz.		Hauptversammlung	-
+08.05.25	Manulife Financial Corp.		Hauptversammlung	-
+08.05.25	Norfolk Southern Corp.		Hauptversammlung	-
+08.05.25	Nucor Corp.		Hauptversammlung	-
+08.05.25	Orascom Development AG		Hauptversammlung	-
+08.05.25	Philips N.V.		Hauptversammlung	-
+08.05.25	Prologis Inc.		Hauptversammlung	-
+08.05.25	Reckitt Benckiser Plc		Hauptversammlung	-
+08.05.25	SECURITAS AB		Hauptversammlung	-
+08.05.25	Sofina SA		Hauptversammlung	-
+08.05.25	Standard Chartered plc		Hauptversammlung	-
+08.05.25	Stryker Corp.		Hauptversammlung	-
+08.05.25	Subsea 7 S.A.		Hauptversammlung	-
+08.05.25	Sun Life Financial Inc.		Hauptversammlung	-
+08.05.25	T. Rowe Price Group Inc.		Hauptversammlung	-
+08.05.25	Talanx AG		Hauptversammlung	-
+08.05.25	The Kraft Heinz Company		Hauptversammlung	-
+08.05.25	Union Pacific Corp.		Hauptversammlung	-
+08.05.25	Uniper		Hauptversammlung	-
+08.05.25	United Parcel Service Inc. (UPS)		Hauptversammlung	-
+08.05.25	United Rentals Inc.		Hauptversammlung	-
+08.05.25	WEC Energy Group Inc		Hauptversammlung	-
+08.05.25	Zebra Technologies Corp.		Hauptversammlung	-
+09.05.25	AbbVie Inc		Hauptversammlung	-
+09.05.25	Admiral Group PLC		Hauptversammlung	-
+09.05.25	AES Corp.		Hauptversammlung	-
+09.05.25	Avance Gas Holding Ltd		Hauptversammlung	-
+09.05.25	CLP Holdings		Hauptversammlung	-
+09.05.25	Colgate-Palmolive Co.		Hauptversammlung	-
+09.05.25	DMG MORI		Hauptversammlung	-
+09.05.25	Draegerwerk AG & Co. KGaA		Hauptversammlung	-
+09.05.25	Drägerwerk AG & Co. KGaA Vz.		Hauptversammlung	-
+09.05.25	GALP Energia		Hauptversammlung	-
+09.05.25	Lockheed Martin Corp.		Hauptversammlung	-
+09.05.25	Lonza AG (N)		Hauptversammlung	-
+09.05.25	Marriott Inc.		Hauptversammlung	-
+09.05.25	Masco Corp.		Hauptversammlung	-
+09.05.25	METALL ZUG AG B		Hauptversammlung	-
+09.05.25	Norsk Hydro ASA		Hauptversammlung	-
+09.05.25	Rightmove PLC Registered Shs		Hauptversammlung	-
+09.05.25	Teradyne Inc.		Hauptversammlung	-
+09.05.25	Vulcan Materials Co.		Hauptversammlung	-
+09.05.25	Wereldhave N.V.		Hauptversammlung	-
+09.05.25	Weyerhaeuser Co.		Hauptversammlung	-
+10.05.25	Zuger Kantonalbank		Hauptversammlung	-
+12.05.25	International Paper Co.		Hauptversammlung	-
+12.05.25	Jungfraubahn AG (N)		Hauptversammlung	-
+12.05.25	Nisource Inc.		Hauptversammlung	-
+12.05.25	Siltronic AG		Hauptversammlung	-
+13.05.25	3M Co.		Hauptversammlung	-
+13.05.25	Alexandria Real Estate Equities Inc.		Hauptversammlung	-
+13.05.25	Arthur J. Gallagher & Co.		Hauptversammlung	-
+13.05.25	Berner Kantonalbank (BEKB) AG		Hauptversammlung	-
+13.05.25	BNP Paribas S.A.		Hauptversammlung	-
+13.05.25	Burkhalter Holding AG		Hauptversammlung	-
+13.05.25	Centene Corp.		Hauptversammlung	-
+13.05.25	ConocoPhillips		Hauptversammlung	-
+13.05.25	Cummins Inc.		Hauptversammlung	-
+13.05.25	Det Norske Oljeselskap ASA		Hauptversammlung	-
+13.05.25	Essex Property Trust		Hauptversammlung	-
+13.05.25	Imerys S.A.		Hauptversammlung	-
+13.05.25	IONOS		Hauptversammlung	-
+13.05.25	Loews Corp.		Hauptversammlung	-
+13.05.25	Lumen Technologies Inc Registered Shs		Hauptversammlung	-
+13.05.25	Orell Fuessli AG		Hauptversammlung	-
+13.05.25	Phoenix Group Holdings		Hauptversammlung	-
+13.05.25	Ping An Insurance Co.		Hauptversammlung	-
+13.05.25	PNE AG		Hauptversammlung	-
+13.05.25	Prudential Financial Inc.		Hauptversammlung	-
+13.05.25	REALTECH AG		Hauptversammlung	-
+13.05.25	Realty Income Corp.		Hauptversammlung	-
+13.05.25	Rheinmetall AG		Hauptversammlung	-
+13.05.25	SAP SE		Hauptversammlung	-
+13.05.25	Sempra Energy		Hauptversammlung	-
+13.05.25	St.James's Place PLC		Hauptversammlung	-
+13.05.25	Tele2 AB (B)		Hauptversammlung	-
+13.05.25	Temenos AG		Hauptversammlung	-
+13.05.25	UZIN UTZ AG		Hauptversammlung	-
+13.05.25	Ventas Inc.		Hauptversammlung	-
+13.05.25	WashTec AG		Hauptversammlung	-
+13.05.25	Waste Management Inc.		Hauptversammlung	-
+13.05.25	Xylem Inc.		Hauptversammlung	-
+14.05.25	1&1 AG		Hauptversammlung	-
+14.05.25	Advance Auto Parts Inc.		Hauptversammlung	-
+14.05.25	Akamai Inc.		Hauptversammlung	-
+14.05.25	AMD (Advanced Micro Devices) Inc.		Hauptversammlung	-
+14.05.25	American International Group (AIG) Inc.		Hauptversammlung	-
+14.05.25	American Tower Corp.		Hauptversammlung	-
+14.05.25	American Water Works Co Inc		Hauptversammlung	-
+14.05.25	Avolta (ex Dufry)		Hauptversammlung	-
+14.05.25	Bilfinger SE		Hauptversammlung	-
+14.05.25	BMW AG		Hauptversammlung	-
+14.05.25	BMW Vz.		Hauptversammlung	-
+14.05.25	Crédit Agricole S.A. (Credit Agricole)		Hauptversammlung	-
+14.05.25	DEMIRE Deutsche Mittelstand Real Estate AG		Hauptversammlung	-
+14.05.25	Elevance Health Inc Registered Shs		Hauptversammlung	-
+14.05.25	Enphase Energy Inc		Hauptversammlung	-
+14.05.25	Everest Reinsurance Group Ltd.		Hauptversammlung	-
+14.05.25	Fair Value REIT-AG		Hauptversammlung	-
+14.05.25	Fiserv Inc.		Hauptversammlung	-
+14.05.25	Fortune Brands Home & Security Inc.		Hauptversammlung	-
+14.05.25	GAM AG		Hauptversammlung	-
+14.05.25	Hess Corp		Hauptversammlung	-
+14.05.25	Hilton Worldwide Holdings Inc Registered Shs When Issued		Hauptversammlung	-
+14.05.25	Holcim AG		Hauptversammlung	-
+14.05.25	Host Hotels & Resorts Inc.		Hauptversammlung	-
+14.05.25	JCDecaux S.A. (JC Decaux S.A.)		Hauptversammlung	-
+14.05.25	K+S AG		Hauptversammlung	-
+14.05.25	Molson Coors Brewing Company (MCBC)		Hauptversammlung	-
+14.05.25	NORDWEST HANDEL AG		Hauptversammlung	-
+14.05.25	Norwegian Air Shuttle		Hauptversammlung	-
+14.05.25	Prudential plc		Hauptversammlung	-
+14.05.25	RATIONAL AG		Hauptversammlung	-
+14.05.25	Robert Half		Hauptversammlung	-
+14.05.25	Romande Energie S.A.		Hauptversammlung	-
+14.05.25	Simon Property Group Inc.		Hauptversammlung	-
+14.05.25	Skyworks Solutions Inc.		Hauptversammlung	-
+14.05.25	Southwest Airlines Co.		Hauptversammlung	-
+14.05.25	Spirax-Sarco Engineering PLC		Hauptversammlung	-
+14.05.25	State Street Corp.		Hauptversammlung	-
+14.05.25	Swiss Life AG (N)		Hauptversammlung	-
+14.05.25	Tencent Holdings Ltd		Hauptversammlung	-
+14.05.25	TRATON		Hauptversammlung	-
+14.05.25	Universal Health Services Inc.		Hauptversammlung	-
+14.05.25	Valiant AG		Hauptversammlung	-
+14.05.25	Vertex Pharmaceuticals Inc.		Hauptversammlung	-
+14.05.25	Westag & Getalit AG (St.)		Hauptversammlung	-
+14.05.25	Westag & Getalit AG (Vz.)		Hauptversammlung	-
+15.05.25	adidas		Hauptversammlung	-
+15.05.25	Adval Tech AG		Hauptversammlung	-
+15.05.25	Adyen B.V. Parts Sociales		Hauptversammlung	-
+15.05.25	Aeroports de Paris ADPAct.		Hauptversammlung	-
+15.05.25	Af Gruppen Asa (A)		Hauptversammlung	-
+15.05.25	AIXTRON SE		Hauptversammlung	-
+15.05.25	Altria Inc.		Hauptversammlung	-
+15.05.25	AT&T Inc. (AT & T Inc.)		Hauptversammlung	-
+15.05.25	Ceragon Networks Ltd.		Hauptversammlung	-
+15.05.25	Chubb Ltd		Hauptversammlung	-
+15.05.25	Commerzbank		Hauptversammlung	-
+15.05.25	CVS Health Corp		Hauptversammlung	-
+15.05.25	E.ON SE		Hauptversammlung	-
+15.05.25	Elmos Semiconductor		Hauptversammlung	-
+15.05.25	Heidelberg Pharma AG		Hauptversammlung	-
+15.05.25	Hiscox Ltd		Hauptversammlung	-
+15.05.25	HUGO BOSS AG		Hauptversammlung	-
+15.05.25	Invitation Homes Inc Registered Shs		Hauptversammlung	-
+15.05.25	Just Eat Takeaway.com		Hauptversammlung	-
+15.05.25	KeyCorp		Hauptversammlung	-
+15.05.25	Kinder Morgan Inc (P)		Hauptversammlung	-
+15.05.25	Las Vegas Sands Corp.		Hauptversammlung	-
+15.05.25	Lloyds Banking Group		Hauptversammlung	-
+15.05.25	Marsh & McLennan Cos. Inc.		Hauptversammlung	-
+15.05.25	Martin Marietta Materials Inc.		Hauptversammlung	-
+15.05.25	Morgan Stanley		Hauptversammlung	-
+15.05.25	Motorola Solutions Inc.		Hauptversammlung	-
+15.05.25	Nexans		Hauptversammlung	-
+15.05.25	Next PLC		Hauptversammlung	-
+15.05.25	NN Group N.V.		Hauptversammlung	-
+15.05.25	O Reilly Automotive Inc		Hauptversammlung	-
+15.05.25	ON Semiconductor Corp.		Hauptversammlung	-
+15.05.25	Otis Worldwide Corporation Registered Shs When Issued		Hauptversammlung	-
+15.05.25	Quest Diagnostics Inc.		Hauptversammlung	-
+15.05.25	Redcare Pharmacy (ex Shop Apotheke)		Hauptversammlung	-
+15.05.25	Swire Pacific Ltd.		Hauptversammlung	-
+15.05.25	The Western Union Company Shs		Hauptversammlung	-
+15.05.25	Tractor Supply Co.		Hauptversammlung	-
+15.05.25	UDR Inc		Hauptversammlung	-
+15.05.25	Unite Group PLCShs		Hauptversammlung	-
+15.05.25	United Internet AG		Hauptversammlung	-
+15.05.25	Wabtec Corp. (Westinghouse Air Brake Technologies Corp.)		Hauptversammlung	-
+15.05.25	Wendel InvestissementAct.		Hauptversammlung	-
+15.05.25	Wolters Kluwer N.V.		Hauptversammlung	-
+15.05.25	YUM! Brands Inc.		Hauptversammlung	-
+16.05.25	Alliant Energy Corp.		Hauptversammlung	-
+16.05.25	Dassault Aviation SA		Hauptversammlung	-
+16.05.25	Dürr AG		Hauptversammlung	-
+16.05.25	HELLA GmbH & Co. KGaA		Hauptversammlung	-
+16.05.25	IntercontinentalExchange Group Inc		Hauptversammlung	-
+16.05.25	Michelin SA		Hauptversammlung	-
+16.05.25	PPL Corp.		Hauptversammlung	-
+16.05.25	TAG Immobilien AG		Hauptversammlung	-
+16.05.25	technotrans SE		Hauptversammlung	-
+16.05.25	Thales S.A.		Hauptversammlung	-
+16.05.25	Volkswagen (VW) AG Vz.		Hauptversammlung	-
+16.05.25	Volkswagen (VW) St.		Hauptversammlung	-
+16.05.25	Wienerberger AG		Hauptversammlung	-
+19.05.25	Consolidated Edison Inc.		Hauptversammlung	-
+19.05.25	Republic Services Inc.		Hauptversammlung	-
+20.05.25	Baker Hughes Inc.		Hauptversammlung	-
+20.05.25	BIC S.A.		Hauptversammlung	-
+20.05.25	Boston Properties Inc.		Hauptversammlung	-
+20.05.25	CDW Corp (New)		Hauptversammlung	-
+20.05.25	Charles River Laboratories International Inc.		Hauptversammlung	-
+20.05.25	CPI Europe AG (ex IMMOFINANZ)		Hauptversammlung	-
+20.05.25	Fresnillo PLC		Hauptversammlung	-
+20.05.25	Gap Inc.		Hauptversammlung	-
+20.05.25	Hengan International Group Co Ltd		Hauptversammlung	-
+20.05.25	Honeywell		Hauptversammlung	-
+20.05.25	IPG Photonics CorpShs		Hauptversammlung	-
+20.05.25	JPMorgan Chase & Co.		Hauptversammlung	-
+20.05.25	Jungheinrich AG		Hauptversammlung	-
+20.05.25	McDonald's Corp.		Hauptversammlung	-
+20.05.25	Mid-America Apartment Communities IncShs		Hauptversammlung	-
+20.05.25	Nemetschek SE		Hauptversammlung	-
+20.05.25	NOV Inc Registered Shs		Hauptversammlung	-
+20.05.25	Principal Financial Group Inc.		Hauptversammlung	-
+20.05.25	PSI Software AG		Hauptversammlung	-
+20.05.25	SAF-HOLLAND SE		Hauptversammlung	-
+20.05.25	SEB S.A.		Hauptversammlung	-
+20.05.25	Shell (ex Royal Dutch Shell)		Hauptversammlung	-
+20.05.25	Société Générale (Societe Generale)		Hauptversammlung	-
+20.05.25	Symrise AG		Hauptversammlung	-
+20.05.25	Verisk Analytics Inc (A)		Hauptversammlung	-
+21.05.25	AEVIS VICTORIA SA		Hauptversammlung	-
+21.05.25	Align Technology Inc.		Hauptversammlung	-
+21.05.25	ASR Nederland N.V		Hauptversammlung	-
+21.05.25	Assurant IncShs		Hauptversammlung	-
+21.05.25	AvalonBay Communities Inc.		Hauptversammlung	-
+21.05.25	CBRE Group Inc. (A)		Hauptversammlung	-
+21.05.25	CK Infrastructure Holdings Limited Registered Shs		Hauptversammlung	-
+21.05.25	Crown Castle Corp		Hauptversammlung	-
+21.05.25	CTS Eventim		Hauptversammlung	-
+21.05.25	DENTSPLY SIRONA Inc		Hauptversammlung	-
+21.05.25	Diamondback Energy Inc		Hauptversammlung	-
+21.05.25	Dierig Holding AG		Hauptversammlung	-
+21.05.25	EOG Resources Inc.		Hauptversammlung	-
+21.05.25	Equinix Inc		Hauptversammlung	-
+21.05.25	Erste Group Bank AG		Hauptversammlung	-
+21.05.25	Extra Space Storage Inc.		Hauptversammlung	-
+21.05.25	FirstEnergy Corp		Hauptversammlung	-
+21.05.25	Halliburton Co.		Hauptversammlung	-
+21.05.25	Hartford Financial Services Group Inc.		Hauptversammlung	-
+21.05.25	Hasbro Inc.		Hauptversammlung	-
+21.05.25	HolidayCheck AG		Hauptversammlung	-
+21.05.25	Illumina Inc.		Hauptversammlung	-
+21.05.25	KHD Humboldt Wedag Industrial Services AG		Hauptversammlung	-
+21.05.25	Mondelez		Hauptversammlung	-
+21.05.25	MTR Corporation Ltd.		Hauptversammlung	-
+21.05.25	Northrop Grumman Corp.		Hauptversammlung	-
+21.05.25	Old Dominion Freight Line Inc.		Hauptversammlung	-
+21.05.25	ONEOK Inc (New)		Hauptversammlung	-
+21.05.25	Orange S.A. (ex France Télécom)		Hauptversammlung	-
+21.05.25	Orior AG		Hauptversammlung	-
+21.05.25	Partners Group AG		Hauptversammlung	-
+21.05.25	Phillips 66		Hauptversammlung	-
+21.05.25	Pinnacle West Capital Corp.		Hauptversammlung	-
+21.05.25	Porsche AG (Dr. Ing. h.c. F. Porsche Aktiengesellschaft)		Hauptversammlung	-
+21.05.25	Power Assets Holdings Ltd.		Hauptversammlung	-
+21.05.25	PUMA SE		Hauptversammlung	-
+21.05.25	Ross Stores Inc.		Hauptversammlung	-
+21.05.25	SGL Carbon SE		Hauptversammlung	-
+21.05.25	Southern Co.		Hauptversammlung	-
+21.05.25	SR.Teleperformance S.A. (SR Teleperformance		Hauptversammlung	-
+21.05.25	TAKKT AG		Hauptversammlung	-
+21.05.25	Telenor ASA		Hauptversammlung	-
+21.05.25	TERNA - Trasmissione Elettricita Rete Nazionale S.p.A.		Hauptversammlung	-
+21.05.25	Thermo Fisher Scientific Inc		Hauptversammlung	-
+21.05.25	Travelers Inc (Travelers Companies)		Hauptversammlung	-
+21.05.25	United Airlines Holdings Inc Registered Shs		Hauptversammlung	-
+21.05.25	Warteck Invest AG (N)		Hauptversammlung	-
+21.05.25	Xcel Energy Inc.		Hauptversammlung	-
+21.05.25	Zoetis Inc (A)		Hauptversammlung	-
+22.05.25	Amadeus Fire AG		Hauptversammlung	-
+22.05.25	APA Corporation Registered Shs		Hauptversammlung	-
+22.05.25	ArkemaAct.		Hauptversammlung	-
+22.05.25	Brenntag SE		Hauptversammlung	-
+22.05.25	Charles Schwab		Hauptversammlung	-
+22.05.25	China Mobile (Hong Kong) Ltd.		Hauptversammlung	-
+22.05.25	CK Hutchison Holdings Ltd		Hauptversammlung	-
+22.05.25	ConvaTec PLC		Hauptversammlung	-
+22.05.25	DuPont de Nemours		Hauptversammlung	-
+22.05.25	Grammer AG		Hauptversammlung	-
+22.05.25	Henry Schein Inc.		Hauptversammlung	-
+22.05.25	Home Depot Inc., The		Hauptversammlung	-
+22.05.25	init innovation in traffic systems SE		Hauptversammlung	-
+22.05.25	Intertek plc		Hauptversammlung	-
+22.05.25	LANXESS AG		Hauptversammlung	-
+22.05.25	Legal & General plc		Hauptversammlung	-
+22.05.25	Ludwig Beck am Rathauseck - Textilhaus Feldmeier AG		Hauptversammlung	-
+22.05.25	Mohawk Industries Inc.		Hauptversammlung	-
+22.05.25	NextEra Energy Inc		Hauptversammlung	-
+22.05.25	NEXUS AG		Hauptversammlung	-
+22.05.25	Phoenix Mecano AG		Hauptversammlung	-
+22.05.25	q.beyond (ex QSC)		Hauptversammlung	-
+22.05.25	Quanta Services Inc.		Hauptversammlung	-
+22.05.25	SAFRAN S.A.		Hauptversammlung	-
+22.05.25	Salzgitter		Hauptversammlung	-
+22.05.25	ServiceNow Inc		Hauptversammlung	-
+22.05.25	SFC Energy AG		Hauptversammlung	-
+22.05.25	Unum Group		Hauptversammlung	-
+22.05.25	VeriSign Inc.		Hauptversammlung	-
+22.05.25	Verizon Inc.		Hauptversammlung	-
+22.05.25	Waters Corp.		Hauptversammlung	-
+22.05.25	Welltower Inc		Hauptversammlung	-
+22.05.25	Wüstenrot & Württembergische AG		Hauptversammlung	-
+23.05.25	AIA Group Ltd		Hauptversammlung	-
+23.05.25	Amgen Inc.		Hauptversammlung	-
+23.05.25	Basler AG		Hauptversammlung	-
+23.05.25	Berentzen-Gruppe AG		Hauptversammlung	-
+23.05.25	Coca-Cola HBC AG		Hauptversammlung	-
+23.05.25	Curatis AG		Hauptversammlung	-
+23.05.25	Invesco Ltd		Hauptversammlung	-
+23.05.25	KHD Humboldt Wedag International AG		Hauptversammlung	-
+23.05.25	Kongsberg Automotive Holding ASA		Hauptversammlung	-
+23.05.25	Lyondellbasell Industries N.V.		Hauptversammlung	-
+23.05.25	MAX Automation SE		Hauptversammlung	-
+23.05.25	Peach Property Group AG		Hauptversammlung	-
+23.05.25	Porsche Automobil Holding SE Vz		Hauptversammlung	-
+23.05.25	SBA Communications REIT (A)		Hauptversammlung	-
+23.05.25	TotalEnergies		Hauptversammlung	-
+23.05.25	Vienna Insurance		Hauptversammlung	-
+23.05.25	Wacker Neuson SE		Hauptversammlung	-
+23.05.25	WPP 2012 PLC		Hauptversammlung	-
+26.05.25	Ackermans & van Haaren S.A.		Hauptversammlung	-
+26.05.25	Deutsche Wohnen SE		Hauptversammlung	-
+27.05.25	BayWa AG (NA)		Hauptversammlung	-
+27.05.25	BayWa AG (vink. NA)		Hauptversammlung	-
+27.05.25	Biotec Pharmacon ASAShs		Hauptversammlung	-
+27.05.25	Daimler Truck		Hauptversammlung	-
+27.05.25	Deutsche Beteiligungs AG		Hauptversammlung	-
+27.05.25	Etablissements Maurel & PromAct.		Hauptversammlung	-
+27.05.25	Fraport AG		Hauptversammlung	-
+27.05.25	GSW Immobilien AG		Hauptversammlung	-
+27.05.25	H&R GmbH & Co. KGaA		Hauptversammlung	-
+27.05.25	HENSOLDT		Hauptversammlung	-
+27.05.25	INDUS AG		Hauptversammlung	-
+27.05.25	KRONES AG		Hauptversammlung	-
+27.05.25	LEGRAND SA Act. Prov. OPO		Hauptversammlung	-
+27.05.25	MCH		Hauptversammlung	-
+27.05.25	Medios AG		Hauptversammlung	-
+27.05.25	Merck Co.		Hauptversammlung	-
+27.05.25	OMV AG		Hauptversammlung	-
+27.05.25	PT Telekomunikasi Indonesia Tbk. (PT TELKOM) (Spons. ADRS)		Hauptversammlung	-
+27.05.25	Publicis S.A.		Hauptversammlung	-
+27.05.25	Seven & i Holdings Co. Ltd.		Hauptversammlung	-
+27.05.25	Sunny Optical Technology (Group) Co LtdShs		Hauptversammlung	-
+27.05.25	Zalando		Hauptversammlung	-
+28.05.25	3U HOLDING AG		Hauptversammlung	-
+28.05.25	Accor S.A.		Hauptversammlung	-
+28.05.25	Aeon Co. Ltd.		Hauptversammlung	-
+28.05.25	Carrefour S.A.		Hauptversammlung	-
+28.05.25	Chevron Corp.		Hauptversammlung	-
+28.05.25	China Petroleum & Chemical (Sinopec)		Hauptversammlung	-
+28.05.25	Evonik AG		Hauptversammlung	-
+28.05.25	ExxonMobil Corp. (Exxon Mobil)		Hauptversammlung	-
+28.05.25	Forvia		Hauptversammlung	-
+28.05.25	GE HealthCare Technologies		Hauptversammlung	-
+28.05.25	Glencore plc		Hauptversammlung	-
+28.05.25	Haleon PLC		Hauptversammlung	-
+28.05.25	Howmet Aerospace		Hauptversammlung	-
+28.05.25	Idorsia AG		Hauptversammlung	-
+28.05.25	IVU Traffic AG		Hauptversammlung	-
+28.05.25	Juniper Networks Inc.		Hauptversammlung	-
+28.05.25	Klöckner & Co (KlöCo)		Hauptversammlung	-
+28.05.25	LEG Immobilien		Hauptversammlung	-
+28.05.25	Meta Platforms (ex Facebook)		Hauptversammlung	-
+28.05.25	ProSiebenSat.1 Media SE		Hauptversammlung	-
+28.05.25	Royal Caribbean Cruises Ltd.		Hauptversammlung	-
+28.05.25	secunet Security Networks AG		Hauptversammlung	-
+28.05.25	SHL Telemedicine		Hauptversammlung	-
+28.05.25	STMicroelectronics N.V.		Hauptversammlung	-
+28.05.25	TeamViewer		Hauptversammlung	-
+28.05.25	Vonovia SE		Hauptversammlung	-
+28.05.25	Yara International ASA		Hauptversammlung	-
+28.05.25	Yaskawa Electric Corp.		Hauptversammlung	-
+29.05.25	Allstate Corp.		Hauptversammlung	-
+29.05.25	Axon Enterprise		Hauptversammlung	-
+29.05.25	Dollar General Corporation		Hauptversammlung	-
+29.05.25	Gartner Inc.		Hauptversammlung	-
+29.05.25	Iron Mountain Inc		Hauptversammlung	-
+29.05.25	Phosagro		Hauptversammlung	-
+29.05.25	Sealed Air Corp.		Hauptversammlung	-
+29.05.25	The Mosaic Co		Hauptversammlung	-
+29.05.25	Zimmer Biomet		Hauptversammlung	-
+30.05.25	COSMO Pharmaceuticals N.V.		Hauptversammlung	-
+30.05.25	KPS AG		Hauptversammlung	-
+30.05.25	Lowe's Companies Inc.		Hauptversammlung	-
+30.05.25	Transocean Ltd.		Hauptversammlung	-
+02.06.25	flatexDEGIRO AG		Hauptversammlung	-
+02.06.25	FRIEDRICH VORWERK		Hauptversammlung	-
+02.06.25	UNIQA Insurance AG		Hauptversammlung	-
+02.06.25	UnitedHealth Inc.		Hauptversammlung	-
+02.06.25	Warner Bros. Discovery		Hauptversammlung	-
+03.06.25	adesso SE		Hauptversammlung	-
+03.06.25	Booking Holdings		Hauptversammlung	-
+03.06.25	Cognizant Corp.		Hauptversammlung	-
+03.06.25	Datadog Inc Registered Shs -A-		Hauptversammlung	-
+03.06.25	Expedia Inc.		Hauptversammlung	-
+03.06.25	Fortive Corp When Issued		Hauptversammlung	-
+03.06.25	General Motors		Hauptversammlung	-
+03.06.25	Hypoport SE		Hauptversammlung	-
+03.06.25	Otello Corporation ASA		Hauptversammlung	-
+03.06.25	PWO AG		Hauptversammlung	-
+03.06.25	RHÖN-KLINIKUM AG		Hauptversammlung	-
+03.06.25	SUSS MicroTec SE (ex SÜSS MicroTec)		Hauptversammlung	-
+03.06.25	Taiwan Semiconductor Manufacturing Co. Ltd. (TSMC) (Spons. ADRs)		Hauptversammlung	-
+03.06.25	Telekom Austria AG		Hauptversammlung	-
+04.06.25	AIR France-KLM		Hauptversammlung	-
+04.06.25	Airbnb		Hauptversammlung	-
+04.06.25	AppLovin Corp Registered Shs -A-		Hauptversammlung	-
+04.06.25	AUTO1		Hauptversammlung	-
+04.06.25	CENIT AG		Hauptversammlung	-
+04.06.25	CEWE Stiftung & Co. KGaA		Hauptversammlung	-
+04.06.25	Devon Energy Corp.		Hauptversammlung	-
+04.06.25	Koenig & Bauer AG		Hauptversammlung	-
+04.06.25	LPKF Laser & Electronics AG		Hauptversammlung	-
+04.06.25	MarketAxess Holdings Inc.		Hauptversammlung	-
+04.06.25	MediClin AG		Hauptversammlung	-
+04.06.25	Mowi		Hauptversammlung	-
+04.06.25	PATRIZIA SE		Hauptversammlung	-
+04.06.25	ProCredit Holding AG & Co.KGaA		Hauptversammlung	-
+04.06.25	Super Micro Computer Inc		Hauptversammlung	-
+04.06.25	Workday Inc (A)		Hauptversammlung	-
+05.06.25	Allegion PLC		Hauptversammlung	-
+05.06.25	Bath & Body Works		Hauptversammlung	-
+05.06.25	DaVita Inc Registered Shs		Hauptversammlung	-
+05.06.25	DNO International ASA (A)		Hauptversammlung	-
+05.06.25	Expand Energy		Hauptversammlung	-
+05.06.25	Flutter Entertainment		Hauptversammlung	-
+05.06.25	FRIWO AG		Hauptversammlung	-
+05.06.25	Gerresheimer AG		Hauptversammlung	-
+05.06.25	Lucid		Hauptversammlung	-
+05.06.25	Netflix Inc.		Hauptversammlung	-
+05.06.25	Palantir		Hauptversammlung	-
+05.06.25	PayPal Inc		Hauptversammlung	-
+05.06.25	pbb AG (Deutsche Pfandbriefbank)		Hauptversammlung	-
+05.06.25	Saint-Gobain S.A. (Compagnie de Saint-Gobain)		Hauptversammlung	-
+05.06.25	Salesforce		Hauptversammlung	-
+05.06.25	Scout24		Hauptversammlung	-
+05.06.25	Sixt SE St.		Hauptversammlung	-
+05.06.25	Sixt SE Vz.		Hauptversammlung	-
+05.06.25	Teva Pharmaceutical Industries Ltd. (spons. ADRs)		Hauptversammlung	-
+05.06.25	Trane Technologies PLC		Hauptversammlung	-
+05.06.25	Walmart		Hauptversammlung	-
+05.06.25	WASGAU Produktions & Handels AG		Hauptversammlung	-
+05.06.25	Worldline SA		Hauptversammlung	-
+05.06.25	Xiaomi		Hauptversammlung	-
+06.06.25	Alphabet A (ex Google)		Hauptversammlung	-
+06.06.25	Alphabet C (ex Google)		Hauptversammlung	-
+06.06.25	bet-at-home.com AG		Hauptversammlung	-
+06.06.25	Digital Realty Trust Inc.		Hauptversammlung	-
+06.06.25	Garmin Ltd.		Hauptversammlung	-
+06.06.25	HelloFresh		Hauptversammlung	-
+06.06.25	INTERROLL AG		Hauptversammlung	-
+06.06.25	T-Mobile US		Hauptversammlung	-
+06.06.25	Viscom AG		Hauptversammlung	-
+10.06.25	Caesars Entertainment		Hauptversammlung	-
+10.06.25	Incyte Corp.		Hauptversammlung	-
+10.06.25	Organon & Company		Hauptversammlung	-
+10.06.25	Roper Technolgies Inc.		Hauptversammlung	-
+10.06.25	Sonova AG		Hauptversammlung	-
+11.06.25	Caterpillar Inc.		Hauptversammlung	-
+11.06.25	Chipotle Mexican Grill Inc.		Hauptversammlung	-
+11.06.25	Freeport-McMoRan Inc		Hauptversammlung	-
+11.06.25	HAWESKO Holding AG		Hauptversammlung	-
+11.06.25	Instone Real Estate Group AG		Hauptversammlung	-
+11.06.25	Kontron		Hauptversammlung	-
+11.06.25	Lululemon Athletica IncShs		Hauptversammlung	-
+11.06.25	Nasdaq Inc		Hauptversammlung	-
+11.06.25	NXP Semiconductors N.V.		Hauptversammlung	-
+11.06.25	Target Corp.		Hauptversammlung	-
+11.06.25	W. R. Berkley Corp.		Hauptversammlung	-
+11.06.25	Williams-Sonoma Inc.		Hauptversammlung	-
+12.06.25	Fidelity National Information Services IncShs		Hauptversammlung	-
+12.06.25	Generac Holdings Inc		Hauptversammlung	-
+12.06.25	Ingersoll Rand Inc Registered Shs		Hauptversammlung	-
+12.06.25	JENOPTIK AG		Hauptversammlung	-
+12.06.25	Live Nation Entertainment IncShs		Hauptversammlung	-
+12.06.25	Masterflex SE		Hauptversammlung	-
+12.06.25	Microstrategy		Hauptversammlung	-
+12.06.25	Monolithic Power Systems Inc.		Hauptversammlung	-
+12.06.25	Monster Beverage Corp		Hauptversammlung	-
+12.06.25	Norwegian Cruise Line Ltd		Hauptversammlung	-
+12.06.25	OHB SE		Hauptversammlung	-
+12.06.25	paragon GmbH & Co. KGaA		Hauptversammlung	-
+12.06.25	STS Group AG		Hauptversammlung	-
+12.06.25	Tesco PLC		Hauptversammlung	-
+12.06.25	TKO GROUP		Hauptversammlung	-
+12.06.25	Toyota Motor Corp.		Hauptversammlung	-
+12.06.25	Zoom Communications		Hauptversammlung	-
+13.06.25	Aumann AG		Hauptversammlung	-
+13.06.25	Best Buy Co. Inc.		Hauptversammlung	-
+13.06.25	Denso Corp.		Hauptversammlung	-
+13.06.25	Fortinet Inc		Hauptversammlung	-
+13.06.25	Marvell Technology		Hauptversammlung	-
+13.06.25	Neopost S.A.		Hauptversammlung	-
+13.06.25	Regeneron Pharmaceuticals Inc.		Hauptversammlung	-
+17.06.25	Biogen Inc		Hauptversammlung	-
+17.06.25	InTiCa Systems AG		Hauptversammlung	-
+17.06.25	Larsen & Toubro Ltd.		Hauptversammlung	-
+17.06.25	MercadoLibre IncShs		Hauptversammlung	-
+17.06.25	MetLife Inc.		Hauptversammlung	-
+17.06.25	Synchrony Financial		Hauptversammlung	-
+17.06.25	Tokyo Electron Ltd.		Hauptversammlung	-
+17.06.25	Trimble Navigation		Hauptversammlung	-
+17.06.25	Westwing AG		Hauptversammlung	-
+18.06.25	Autodesk Inc.		Hauptversammlung	-
+18.06.25	Coinbase		Hauptversammlung	-
+18.06.25	Comcast Corp. (Class A)		Hauptversammlung	-
+18.06.25	CrowdStrike		Hauptversammlung	-
+18.06.25	Delivery Hero		Hauptversammlung	-
+18.06.25	Eckert & Ziegler		Hauptversammlung	-
+18.06.25	Eisai Co. Ltd.		Hauptversammlung	-
+18.06.25	Formycon AG		Hauptversammlung	-
+18.06.25	KDDI Corp.		Hauptversammlung
+18.06.25	Keurig Dr Pepper Inc Registered Shs		Hauptversammlung
+18.06.25	Mitsui & Co. Ltd.		Hauptversammlung
+18.06.25	Nippon Yusen K.K. (NYK line)		Hauptversammlung
